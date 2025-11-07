@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gizlilik Politikası & KVKK Aydınlatma</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    main{max-width:900px;margin:20px auto;padding:20px}
+    h1{font-size:28px;margin:10px 0 6px}
+    h2{font-size:18px;margin:20px 0 8px}
+    p,li{color:#cbd0df;line-height:1.7}
+    code{background:#0e0f17;border:1px solid #23253a;padding:2px 6px;border-radius:6px}
+  </style>
+</head>
+<body>
+  <header class="hdr container">
+    <div class="logo"><span class="dot"></span> <b>GameMarket</b></div>
+    <nav><a class="back" href="index.html">← Anasayfa</a></nav>
+  </header>
+
+  <main>
+    <h1>Gizlilik Politikası & KVKK Aydınlatma Metni</h1>
+    <p><em>Güncelleme: <span id="d"></span></em></p>
+
+    <h2>Veri Sorumlusu</h2>
+    <p>[Şirket Ünvanı] — [Adres] — E-posta: [E-posta] — Tel: [Telefon]</p>
+
+    <h2>İşlenen Kişisel Veriler</h2>
+    <ul>
+      <li>Kimlik ve iletişim: ad-soyad, e-posta, telefon</li>
+      <li>İşlem bilgisi: sipariş, ödeme onayı, teslimat kayıtları</li>
+      <li>Teknik veriler: IP, cihaz/çerez verileri (isteğe bağlı analiz amaçlı)</li>
+    </ul>
+
+    <h2>İşleme Amaçları ve Hukuki Sebepler</h2>
+    <ul>
+      <li>Sözleşmenin kurulması/ifası (mesafeli satış)</li>
+      <li>Mevzuat gereklilikleri (muhasebe, vergi)</li>
+      <li>Açık rıza gerektiren pazarlama/çerezler (varsa)</li>
+    </ul>
+
+    <h2>Aktarım</h2>
+    <p>Ödeme sağlayıcıları, barındırma/altyapı hizmetleri ve destek aldığımız tedarikçilerle sınırlı ve amaçla orantılı paylaşım yapılır.</p>
+
+    <h2>Veri Saklama Süreleri</h2>
+    <p>Sözleşmesel ve yasal yükümlülükler gereği makul sürelerle saklanır; süre sonunda silinir/anonimleştirilir.</p>
+
+    <h2>İlgili Kişi Hakları</h2>
+    <p>KVKK m.11 kapsamındaki haklarınız için <code>[E-posta]</code> adresine başvurabilirsiniz.</p>
+  </main>
+
+  <footer class="container">© <span id="year"></span> [Şirket Ünvanı]</footer>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('d').textContent=new Date().toLocaleDateString('tr-TR');
+  </script>
+</body>
+</html>

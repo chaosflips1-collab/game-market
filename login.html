@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Giriş Yap — GameMarket</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.ico" />
+</head>
+<body>
+  <!-- Üst bar (mevcut temayla aynı sınıflar) -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <div class="title">GameMarket</div>
+        <div class="crumb">/ Giriş</div>
+      </div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <!-- Tema anahtarı -->
+    <label class="switch">
+      <input id="themeToggle" type="checkbox" />
+      <span class="slider"></span>
+      <span class="switch-label">Dark</span>
+    </label>
+
+    <!-- Sosyal + Auth -->
+    <nav class="socials">
+      <a class="sbtn ig" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"></a>
+      <a class="sbtn fb" href="https://www.facebook.com/"   target="_blank" rel="noopener" aria-label="Facebook"></a>
+      <a class="sbtn tw" href="https://www.twitch.tv/?lang=tr-TR" target="_blank" rel="noopener" aria-label="Twitch"></a>
+      <a class="sbtn kk" href="https://kick.com/yourchannel" target="_blank" rel="noopener" aria-label="Kick"></a>
+    </nav>
+
+    <div class="auth">
+      <a class="btn ghost" href="index.html">Anasayfa</a>
+      <a class="btn solid" href="register.html">Kayıt Ol</a>
+    </div>
+  </header>
+
+  <section class="section auth-wrap">
+    <div class="auth-card">
+      <h1>Giriş Yap</h1>
+      <p class="muted">Hesabınla devam et.</p>
+
+      <form id="loginForm" class="form" novalidate>
+        <div class="field">
+          <label>E-posta</label>
+          <input type="email" name="email" placeholder="ornek@eposta.com" required />
+        </div>
+
+        <div class="field with-action">
+          <label>Şifre</label>
+          <div class="control">
+            <input id="loginPass" type="password" name="password" placeholder="••••••••" required minlength="6" />
+            <button type="button" class="eye" data-target="#loginPass" aria-label="Şifreyi göster/gizle">👁️</button>
+          </div>
+          <a class="rightlink" href="#">Şifremi Unuttum</a>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" name="remember" />
+          <span>Beni hatırla</span>
+        </label>
+
+        <button class="btn solid full" type="submit">Giriş Yap</button>
+      </form>
+
+      <div class="alt">
+        Hesabın yok mu? <a href="register.html">Kayıt Ol</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ön Bilgilendirme Formu</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    main{max-width:900px;margin:20px auto;padding:20px}
+    h1{font-size:28px;margin:10px 0 6px}
+    h2{font-size:18px;margin:20px 0 8px}
+    p,li{color:#cbd0df;line-height:1.7}
+  </style>
+</head>
+<body>
+  <header class="hdr container">
+    <div class="logo"><span class="dot"></span> <b>GameMarket</b></div>
+    <nav><a class="back" href="index.html">← Anasayfa</a></nav>
+  </header>
+
+  <main>
+    <h1>Ön Bilgilendirme Formu</h1>
+    <p><em>Güncelleme: <span id="d"></span></em></p>
+
+    <h2>Satıcı Bilgileri</h2>
+    <p>[Şirket Ünvanı] — [Adres] — Vergi Dairesi/No: [—] — E-posta: [E-posta] — Tel: [Telefon]</p>
+
+    <h2>Ürünlerin Temel Nitelikleri</h2>
+    <p>Dijital kodlar/hediye kartları/top-up bakiyeleri; teslimat dijital olup fiziksel gönderim yoktur.</p>
+
+    <h2>Toplam Ücret</h2>
+    <p>Tüm vergiler dahil nihai fiyat, sipariş onayı öncesi gösterilir.</p>
+
+    <h2>Ödeme ve Teslimat</h2>
+    <ul>
+      <li>Ödeme sağlayıcı üzerinden güvenli tahsilat (3D Secure).</li>
+      <li>Onay sonrası kod görüntülenir veya iletişim kanallarına iletilir.</li>
+    </ul>
+
+    <h2>Cayma Hakkı</h2>
+    <p>Kullanılmış/aktif edilmiş dijital kodlarda cayma hakkı yoktur. Kullanılmamış kodlar 14 gün içinde iade edilebilir.</p>
+
+    <h2>Şikayet ve İletişim</h2>
+    <p>[E-posta] — [Telefon]</p>
+  </main>
+
+  <footer class="container">© <span id="year"></span> [Şirket Ünvanı]</footer>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('d').textContent=new Date().toLocaleDateString('tr-TR');
+  </script>
+</body>
+</html>

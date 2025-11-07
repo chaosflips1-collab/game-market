@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>İade & İptal Koşulları</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    main{max-width:900px;margin:20px auto;padding:20px}
+    h1{font-size:28px;margin:10px 0 6px}
+    h2{font-size:18px;margin:20px 0 8px}
+    p,li{color:#cbd0df;line-height:1.7}
+  </style>
+</head>
+<body>
+  <header class="hdr container">
+    <div class="logo"><span class="dot"></span> <b>GameMarket</b></div>
+    <nav><a class="back" href="index.html">← Anasayfa</a></nav>
+  </header>
+
+  <main>
+    <h1>İade & İptal Koşulları</h1>
+    <p><em>Güncelleme: <span id="d"></span></em></p>
+
+    <h2>Genel Esaslar</h2>
+    <ul>
+      <li>Teslimat dijital kod şeklindedir; fiziksel gönderim yoktur.</li>
+      <li>Sipariş, ödeme onayı sonrası anında/çok kısa sürede teslim edilir.</li>
+    </ul>
+
+    <h2>İade Şartları</h2>
+    <ul>
+      <li><strong>Kullanılmamış</strong> kodlar: 14 gün içinde iade mümkündür.</li>
+      <li><strong>Kullanılmış/aktif edilmiş</strong> kodlarda iade yapılamaz.</li>
+      <li>Yanlış ürün/bedel durumunda destek birimimizle iletişime geçiniz.</li>
+    </ul>
+
+    <h2>İptal</h2>
+    <p>Teslim edilmemiş siparişler iptal edilebilir. Teslimat sonrası iptal mümkün değildir.</p>
+
+    <h2>İletişim</h2>
+    <p>[E-posta] — [Telefon]</p>
+  </main>
+
+  <footer class="container">© <span id="year"></span> [Şirket Ünvanı]</footer>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('d').textContent=new Date().toLocaleDateString('tr-TR');
+  </script>
+</body>
+</html>

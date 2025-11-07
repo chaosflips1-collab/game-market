@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mesafeli Satış Sözleşmesi</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    main{max-width:900px;margin:20px auto;padding:20px}
+    h1{font-size:28px;margin:10px 0 6px}
+    h2{font-size:18px;margin:20px 0 8px}
+    p,li{color:#cbd0df;line-height:1.7}
+    .back{display:inline-block;margin:12px 0 6px}
+  </style>
+</head>
+<body>
+  <header class="hdr container">
+    <div class="logo"><span class="dot"></span> <b>GameMarket</b></div>
+    <nav><a class="back" href="index.html">← Anasayfa</a></nav>
+  </header>
+
+  <main>
+    <h1>Mesafeli Satış Sözleşmesi</h1>
+    <p><em>Güncelleme: <span id="d"></span></em></p>
+
+    <h2>1. Taraflar</h2>
+    <p><strong>Satıcı:</strong> [Şirket Ünvanı] — [Adres] — Vergi Dairesi/No: [—] — MERSİS/Ticaret Sicil: [—] — E-posta: [E-posta] — Tel: [Telefon]</p>
+    <p><strong>Alıcı:</strong> Web sitesi üzerinden sipariş veren kişi.</p>
+
+    <h2>2. Konu ve Kapsam</h2>
+    <p>İşbu sözleşmenin konusu, Alıcı’nın www.[alanadınız].com alan adlı internet sitesi üzerinden elektronik ortamda sipariş verdiği dijital ürünlerin (hediye kartı, oyun içi para, kod vb.) satışı ve teslimine ilişkin 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği hükümleri uyarınca tarafların hak ve yükümlülüklerinin belirlenmesidir.</p>
+
+    <h2>3. Ürün/Servis Bilgisi</h2>
+    <p>Ürün tipi: <strong>Dijital teslimat</strong>. Kod/PIN/hizmet anahtarı Alıcı’ya ödeme onayı sonrasında sitede gösterilir veya kayıtlı iletişim kanallarına iletilir.</p>
+
+    <h2>4. Teslimat</h2>
+    <ul>
+      <li>Teslimat şekli: Dijital (anlık/otomatik veya manuel onay sonrası).</li>
+      <li>Alıcı’nın sipariş esnasında beyan ettiği e-posta/telefon numarasına bildirim yapılabilir.</li>
+    </ul>
+
+    <h2>5. Ücret ve Ödeme</h2>
+    <ul>
+      <li>Toplam bedel, vergiler dahil sipariş özeti ekranında yer alır.</li>
+      <li>Ödeme sağlayıcısı (ör. PayTR/iyzico) üzerinden 3D Secure ile tahsil edilir.</li>
+    </ul>
+
+    <h2>6. Cayma Hakkı</h2>
+    <p><strong>Dijital içeriklerin niteliği gereği, kullanılmaya başlanan/teslim edilen tek kullanımlık kodlarda cayma hakkı bulunmaz.</strong> Kullanılmamış kodlar için 14 gün içinde iade talep edilebilir.</p>
+
+    <h2>7. İptal/İade Koşulları</h2>
+    <ul>
+      <li>Kod <strong>kullanılmamışsa</strong> bedel iadesi aynı ödeme yöntemiyle yapılır.</li>
+      <li>Kod <strong>kullanılmışsa</strong> iade yapılamaz; publisher prosedürleri geçerlidir.</li>
+    </ul>
+
+    <h2>8. Uyuşmazlık Çözümü</h2>
+    <p>İl/İlçe Tüketici Hakem Heyetleri ve Tüketici Mahkemeleri yetkilidir. Satıcı iletişim: [E-posta], [Telefon].</p>
+
+    <h2>9. Yürürlük</h2>
+    <p>Alıcı, “siparişi onayla” adımında işbu sözleşme koşullarını kabul etmiş sayılır.</p>
+  </main>
+
+  <footer class="container">© <span id="year"></span> [Şirket Ünvanı]</footer>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('d').textContent=new Date().toLocaleDateString('tr-TR');
+  </script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GameMarket / Önizleme</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.ico">
+</head>
+<body>
+  <!-- Üst bar -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <div class="title">GameMarket</div>
+        <div class="crumb">/ Önizleme</div>
+      </div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <!-- Tema anahtarı -->
+    <label class="switch">
+      <input id="themeToggle" type="checkbox" />
+      <span class="slider"></span>
+      <span class="switch-label">Dark</span>
+    </label>
+
+    <!-- Sosyal butonlar -->
+    <nav class="socials">
+      <a class="soc ig" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 2 .2 2.5.4.6.2 1 .4 1.5.8.5.3.8.7 1.1 1.2.3.4.5.9.7 1.5.2.5.3 1.3.4 2.5.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 2-.4 2.5-.2.6-.4 1-.7 1.5-.3.5-.6.8-1.1 1.2-.4.3-.9.5-1.5.7-.5.2-1.3.3-2.5.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-2-.2-2.5-.4-.6-.2-1.1-.4-1.5-.7-.5-.4-.8-.7-1.1-1.2-.3-.5-.5-1-.7-1.5-.2-.5-.3-1.3-.4-2.5C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-2 .4-2.5.2-.6.4-1.1.7-1.5.3-.5.6-.9 1.1-1.2.5-.4.9-.6 1.5-.8.5-.2 1.3-.3 2.5-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 2.2c-3.1 0-3.4 0-4.7.1-1 .1-1.6.2-2 .3-.5.2-.8.3-1.1.6-.3.2-.5.5-.7.9-.2.3-.4.6-.6 1.1-.1.4-.2 1-.3 2-.1 1.3-.1 1.6-.1 4.7s0 3.4.1 4.7c.1 1 .2 1.6.3 2 .2.5.3.8.6 1.1.2.3.5.5.9.7.3.2.6.4 1.1.6.4.1 1 .2 2 .3 1.3.1 1.6.1 4.7.1s3.4 0 4.7-.1c1-.1 1.6-.2 2-.3.5-.2.8-.3 1.1-.6.3-.2.5-.5.7-.9.2-.3.4-.6.6-1.1.1-.4.2-1 .3-2 .1-1.3.1-1.6.1-4.7s0-3.4-.1-4.7c-.1-1-.2-1.6-.3-2-.2-.5-.3-.8-.6-1.1-.2-.3-.5-.5-.9-.7-.3-.2-.6-.4-1.1-.6-.4-.1-1-.2-2-.3-1.3-.1-1.6-.1-4.7-.1Zm0 3.3a6.3 6.3 0 1 1 0 12.6 6.3 6.3 0 0 1 0-12.6Zm0 2.2a4.1 4.1 0 1 0 0 8.2 4.1 4.1 0 0 0 0-8.2Zm6.6-2.5a1.5 1.5 0 1 1-3.1 0 1.5 1.5 0 0 1 3.1 0Z"/></svg>
+      </a>
+      <a class="soc fb" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M22 12.06C22 6.48 17.52 2 11.94 2S2 6.48 2 12.06c0 5.02 3.68 9.18 8.5 9.94v-7.03H8.08v-2.9h2.42V9.41c0-2.39 1.42-3.71 3.6-3.71 1.04 0 2.12.19 2.12.19v2.33h-1.19c-1.17 0-1.54.73-1.54 1.48v1.77h2.63l-.42 2.9h-2.21V22c4.82-.76 8.51-4.92 8.51-9.94Z"/></svg>
+      </a>
+      <a class="soc tw" href="https://www.twitch.tv/?lang=tr-TR" target="_blank" rel="noopener" aria-label="Twitch">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M3 2h18v11l-4 4h-4l-3 3H8v-3H4V2Zm2 2v12h4v3l3-3h4l3-3V4H5Zm5 8h2V7h-2v5Zm6 0h-2V7h2v5Z"/></svg>
+      </a>
+      <a class="soc kick" href="https://kick.com/yourchannel" target="_blank" rel="noopener" aria-label="Kick">
+        <!-- KICK yazısı -->
+        <span>KICK</span>
+      </a>
+    </nav>
+
+    <div class="auth">
+      <a class="btn ghost" href="#">GİRİŞ YAP</a>
+      <a class="btn solid" href="#">KAYIT OL</a>
+    </div>
+  </header>
+
+  <!-- Hero / arama alanı -->
+  <section class="section hero">
+    <div class="hero-left">
+      <h1>Dijital oyun kodları ve <span class="hl">anında</span> teslimat.</h1>
+
+      <p class="sub">Kategori seç; listeden “Hemen Al” ile WhatsApp’tan sipariş ver.</p>
+
+      <div class="inputs">
+        <div class="input">
+          <span>/search</span>
+          <input id="search" placeholder="Steam Cüzdan" />
+        </div>
+
+        <input id="placeholder" class="input ghost" placeholder="Ara: LoL RP, PUBG UC, Steam…" />
+      </div>
+
+      <div class="stock">
+        <span class="dot green"></span>
+        Stok durumu: Anlık güncel
+      </div>
+    </div>
+
+    <aside class="hero-right">
+      <div class="hero-card"></div>
+    </aside>
+  </section>
+
+  <!-- Çok Satanlar -->
+  <section class="section">
+    <div class="section-head">
+      <h2>ÇOK SATANLAR</h2>
+      <a class="btn small ghost" href="#">TÜMÜNÜ GÖR</a>
+    </div>
+
+    <!-- Kategori sekmeleri -->
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-cat="epin">🟡 E-Pin</button>
+      <button class="tab" data-cat="gift">🎁 Gift Card</button>
+      <button class="tab" data-cat="id">🪙 ID Yükle</button>
+      <button class="tab" data-cat="shop">🛒 Alışveriş</button>
+    </div>
+
+    <!-- Grid -->
+    <div id="grid" class="grid">
+      <!-- Kart 1 -->
+      <article class="card" data-cat="epin">
+        <div class="thumb">
+          <div class="badge">13500 RP</div>
+          <div class="sub-badge">€100 WEST</div>
+        </div>
+        <div class="meta">
+          <div class="tag">E-Pin</div>
+          <h3>LoL EU 13500 RP — 100 EUR</h3>
+          <div class="rating">★★★★★ <span>(5)</span></div>
+        </div>
+        <div class="price"><span>4.896,00</span> TL</div>
+        <a class="buy" href="https://wa.me/905518278406?text=Merhaba%2C%20LoL%2013500%20RP%20—%20100%20EUR%20sipari%C5%9F%20vermek%20istiyorum.">HEMEN AL</a>
+      </article>
+
+      <!-- Kart 2 -->
+      <article class="card" data-cat="epin">
+        <div class="thumb">
+          <div class="badge">10640 RP</div>
+          <div class="sub-badge">€80 WEST</div>
+        </div>
+        <div class="meta">
+          <div class="tag">E-Pin</div>
+          <h3>LoL EU 10640 RP — 80 EUR</h3>
+          <div class="rating">★★★★★ <span>(10)</span></div>
+        </div>
+        <div class="price"><span>3.103,20</span> TL</div>
+        <a class="buy" href="https://wa.me/905518278406?text=Merhaba%2C%20LoL%2010640%20RP%20—%2080%20EUR%20sipari%C5%9F%20vermek%20istiyorum.">HEMEN AL</a>
+      </article>
+
+      <!-- Kart 3 -->
+      <article class="card" data-cat="epin">
+        <div class="thumb">
+          <div class="badge">6500 RP</div>
+          <div class="sub-badge">€50 WEST</div>
+        </div>
+        <div class="meta">
+          <div class="tag">E-Pin</div>
+          <h3>LoL EU 6500 RP — 50 EUR</h3>
+          <div class="rating">★★★★★ <span>(9)</span></div>
+        </div>
+        <div class="price"><span>2.448,00</span> TL</div>
+        <a class="buy" href="https://wa.me/905518278406?text=Merhaba%2C%20LoL%206500%20RP%20—%2050%20EUR%20sipari%C5%9F%20vermek%20istiyorum.">HEMEN AL</a>
+      </article>
+
+      <!-- Kart 4 -->
+      <article class="card" data-cat="gift">
+        <div class="thumb gift"></div>
+        <div class="meta">
+          <div class="tag">Gift Card</div>
+          <h3>DOTA 10 USD Steam Cüzdan Kodu</h3>
+          <div class="rating">★★★★☆ <span>(2)</span></div>
+        </div>
+        <div class="price"><span>495,00</span> TL</div>
+        <a class="buy" href="https://wa.me/905518278406?text=DOTA%2010%20USD%20Steam%20C%C3%BCzdan%20Kodu">HEMEN AL</a>
+      </article>
+
+      <!-- Kart 5 -->
+      <article class="card" data-cat="id">
+        <div class="thumb id"></div>
+        <div class="meta">
+          <div class="tag">ID Yükle</div>
+          <h3>PUBG 325 UC TR ID</h3>
+          <div class="rating">★★★★★ <span>(39)</span></div>
+        </div>
+        <div class="price"><span>180,63</span> TL</div>
+        <a class="buy" href="https://wa.me/905518278406?text=PUBG%20325%20UC%20TR%20ID">HEMEN AL</a>
+      </article>
+
+      <!-- Kart 6 -->
+      <article class="card" data-cat="shop">
+        <div class="thumb shop"></div>
+        <div class="meta">
+          <div class="tag">Alışveriş</div>
+          <h3>Mavi 1000 TL Hediye Kartı</h3>
+          <div class="rating">★★★★☆ <span>(4)</span></div>
+        </div>
+        <div class="price"><span>1.000,00</span> TL</div>
+        <a class="buy" href="https://wa.me/905518278406?text=Mavi%201000%20TL%20Hediye%20Kart%C4%B1">HEMEN AL</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- (İSTEK: Tüm Ürünler gizli) -->
+  <section class="section all-products" hidden>
+    <h2>Tüm Ürünler</h2>
+    <!-- içerik gizli -->
+  </section>
+
+  <!-- WhatsApp balonu -->
+  <a class="wa" href="https://wa.me/905518278406?text=Merhaba!" target="_blank" aria-label="WhatsApp">
+    💬
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>

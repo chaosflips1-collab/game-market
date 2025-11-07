@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kayıt Ol — GameMarket</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.ico" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <div class="title">GameMarket</div>
+        <div class="crumb">/ Kayıt</div>
+      </div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <label class="switch">
+      <input id="themeToggle" type="checkbox" />
+      <span class="slider"></span>
+      <span class="switch-label">Dark</span>
+    </label>
+
+    <nav class="socials">
+      <a class="sbtn ig" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"></a>
+      <a class="sbtn fb" href="https://www.facebook.com/"   target="_blank" rel="noopener" aria-label="Facebook"></a>
+      <a class="sbtn tw" href="https://www.twitch.tv/?lang=tr-TR" target="_blank" rel="noopener" aria-label="Twitch"></a>
+      <a class="sbtn kk" href="https://kick.com/yourchannel" target="_blank" rel="noopener" aria-label="Kick"></a>
+    </nav>
+
+    <div class="auth">
+      <a class="btn ghost" href="index.html">Anasayfa</a>
+      <a class="btn solid" href="login.html">Giriş Yap</a>
+    </div>
+  </header>
+
+  <section class="section auth-wrap">
+    <div class="auth-card">
+      <h1>Kayıt Ol</h1>
+      <p class="muted">Temel bilgilerini doldur.</p>
+
+      <form id="registerForm" class="form" novalidate>
+        <div class="grid2">
+          <div class="field">
+            <label>Ad</label>
+            <input type="text" name="name" placeholder="Adın" required />
+          </div>
+          <div class="field">
+            <label>Soyad</label>
+            <input type="text" name="surname" placeholder="Soyadın" required />
+          </div>
+        </div>
+
+        <div class="field">
+          <label>E-posta</label>
+          <input type="email" name="email" placeholder="ornek@eposta.com" required />
+        </div>
+
+        <div class="field">
+          <label>Telefon (opsiyonel)</label>
+          <input type="tel" name="phone" placeholder="05xx xxx xx xx" />
+        </div>
+
+        <div class="grid2">
+          <div class="field">
+            <label>Şifre</label>
+            <div class="control">
+              <input id="regPass" type="password" name="password" placeholder="En az 6 karakter" required minlength="6" />
+              <button type="button" class="eye" data-target="#regPass" aria-label="Şifreyi göster/gizle">👁️</button>
+            </div>
+          </div>
+          <div class="field">
+            <label>Şifre (Tekrar)</label>
+            <div class="control">
+              <input id="regPass2" type="password" name="password2" placeholder="Tekrar" required minlength="6" />
+              <button type="button" class="eye" data-target="#regPass2" aria-label="Şifreyi göster/gizle">👁️</button>
+            </div>
+          </div>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" required />
+          <span>
+            <a href="#">Mesafeli Satış</a> ve <a href="#">Gizlilik & KVKK</a> koşullarını kabul ediyorum.
+          </span>
+        </label>
+
+        <button class="btn solid full" type="submit">Kayıt Ol</button>
+      </form>
+
+      <div class="alt">
+        Zaten hesabın var mı? <a href="login.html">Giriş Yap</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
